@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Privacy Policy &bull; Nikaro Flashcards</title>
-  <meta name="description" content="Privacy Policy for Nikaro Flashcards: offline-first local storage, zero ads, optional encrypted cloud sync, and instant account deletion.">
+  <meta name="description" content="Privacy Policy for Nikaro Flashcards: private on-device storage, no ads, optional encrypted cloud sync, and instant account deletion.">
 
   <!-- Color Scheme & Anti-FOUC Bootstrap (Synced with index.html) -->
   <meta name="color-scheme" content="light dark">
@@ -408,7 +408,7 @@
 
       <div class="privacy-badge">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
-        <span data-i18n="badge">Privacy-First Architecture</span>
+        <span data-i18n="badge">Your Privacy Comes First</span>
       </div>
 
       <article class="doc-prose" id="policyBody"></article>
@@ -431,57 +431,57 @@
         scheme_switch_light: "Switch to light theme",
         title: "Privacy Policy",
         meta: "Nikaro: Smart Flashcards • Effective Date: October 25, 2026",
-        badge: "Privacy-First Architecture",
+        badge: "Your Privacy Comes First",
         rights: "All rights reserved.",
         footer_home: "← Back to Nikaro Home",
         body: `
-          <p>Welcome to <strong>Nikaro</strong> ("we", "our", or "the app"). We respect your privacy and are committed to protecting it. This Privacy Policy details our data practices and principles, particularly that <strong>your study material belongs entirely to you</strong>.</p>
+          <p>Welcome to <strong>Nikaro</strong> ("we", "our", or "the app"). We respect your privacy and are committed to protecting it. This Privacy Policy explains how we handle data and our core principle: <strong>your study material belongs entirely to you</strong>.</p>
 
-          <h2><span class="section-num">01</span> User Content &amp; Local Storage</h2>
-          <p>Nikaro is designed offline-first:</p>
+          <h2><span class="section-num">01</span> Your Study Content &amp; On-Device Storage</h2>
+          <p>Nikaro works offline right on your device:</p>
           <ul>
-            <li>All flashcard decks, notes, study history, repetition intervals, and user tags are stored locally in a private SQLite database directly on your device.</li>
-            <li>We do not sell, rent, monetize, or harvest the contents of your flashcards or learning materials.</li>
+            <li>All your flashcard decks, notes, study history, review schedules, and tags are stored locally in private storage on your phone or tablet.</li>
+            <li>We never sell, rent, monetize, or collect the contents of your flashcards or study materials.</li>
           </ul>
 
-          <h2><span class="section-num">02</span> Diagnostics, Crash Reports &amp; Telemetry</h2>
-          <p>To ensure reliable spaced repetition scheduling and rapid resolution of software defects, the app uses industry-standard crash reporting:</p>
+          <h2><span class="section-num">02</span> App Stability &amp; Crash Reports</h2>
+          <p>To keep the app reliable and fix bugs quickly, Nikaro uses standard crash reporting:</p>
           <ul>
-            <li><strong>Google Firebase Crashlytics:</strong> In the event of an unexpected crash or freeze, Crashlytics transmits non-personally identifiable crash traces, OS versions, and device model identifiers strictly for debugging and stability improvements.</li>
-            <li><strong>Google Play Services:</strong> Manages standard app installation, version validation, and anonymized performance metrics under the Google Play Terms of Service.</li>
+            <li><strong>Google Firebase Crashlytics:</strong> If the app unexpectedly crashes or freezes, Crashlytics sends anonymous technical error details, OS version, and device model — strictly to help us find and fix the issue.</li>
+            <li><strong>Google Play Services:</strong> Handles standard app installation, updates, and anonymous performance metrics under the Google Play Terms of Service.</li>
           </ul>
 
           <h2><span class="section-num">03</span> Device Permissions</h2>
-          <p>Nikaro requests only the permissions needed for its study features:</p>
+          <p>Nikaro asks only for the permissions needed for features you choose to use:</p>
           <ul>
-            <li><strong>Notifications (POST_NOTIFICATIONS / Alarms):</strong> Used exclusively to deliver scheduled review reminders configured by you.</li>
-            <li><strong>Audio / Microphone (Optional):</strong> Used only when you choose to record custom pronunciation audio for your flashcards. Recorded audio is stored locally on your device.</li>
-            <li><strong>Photo Library / Storage Access (Optional):</strong> Used if you attach images to your flashcard notes.</li>
+            <li><strong>Notifications:</strong> Used solely to send study reminders on the schedule you set.</li>
+            <li><strong>Microphone / Audio (Optional):</strong> Used only if you record your own pronunciation for flashcards. Recordings stay on your device.</li>
+            <li><strong>Photos / Storage (Optional):</strong> Used only if you add images to your flashcards.</li>
           </ul>
 
-          <h2><span class="section-num">04</span> Optional Cloud Synchronization &amp; User Accounts</h2>
-          <p>Using Nikaro with an account is completely optional. You can use the app 100% offline without ever creating an account. If you choose to enable cloud backup and multi-device synchronization:</p>
+          <h2><span class="section-num">04</span> Optional Cloud Sync &amp; Accounts</h2>
+          <p>Creating an account is completely optional — you can use Nikaro 100% offline without signing up. If you choose to turn on cloud backup and sync across devices:</p>
           <ul>
-            <li>Authentication is securely processed via <strong>Supabase</strong>. Your credentials and session tokens are encrypted and stored using OS-level security (iOS Keychain and Android Keystore).</li>
-            <li>Synchronized decks, cards, and review states are transmitted over encrypted HTTPS/TLS connections.</li>
+            <li>Sign-in is securely handled by <strong>Supabase</strong>. Your login session is protected using your device's built-in security (iOS Keychain and Android Keystore).</li>
+            <li>Synced decks, cards, and study progress are transferred over an encrypted connection (HTTPS).</li>
           </ul>
 
           <h2><span class="section-num">05</span> Account &amp; Data Deletion</h2>
-          <p>In compliance with Google Play and Apple App Store policies, you retain full ownership of your data and can permanently delete it at any time:</p>
+          <p>In line with Google Play and Apple App Store policies, you stay in full control of your data and can permanently delete it at any time:</p>
           <ul>
-            <li><strong>Instant In-App Deletion:</strong> Delete your account and all cloud data inside the app via <em>Settings &rarr; Profile &rarr; Delete Account</em>. This immediately and permanently removes your credentials, cloud decks, notes, and study logs from our servers.</li>
-            <li><strong>Offline Data:</strong> Uninstalling the app or clearing app data immediately removes all local flashcard content on your device.</li>
+            <li><strong>Instant In-App Deletion:</strong> Delete your account and all cloud data inside the app via <em>Settings &rarr; Profile &rarr; Delete Account</em>. This immediately and permanently removes your account, cloud decks, cards, and study history from our servers.</li>
+            <li><strong>Local Device Data:</strong> Uninstalling the app or clearing app data immediately removes all local flashcards stored on your device.</li>
             <li><strong>Deletion Request by Email:</strong> You may also request deletion by emailing <a href="mailto:nikaro.app@gmail.com?subject=Account%20Deletion%20Request">nikaro.app@gmail.com</a> with the subject <em>"Account Deletion Request"</em>. Requests are processed within 30 days.</li>
           </ul>
 
-          <h2><span class="section-num">06</span> Third-Party Sharing</h2>
-          <p>We do not sell, rent, or trade your personal data or flashcard content to advertising networks, data brokers, or marketing platforms. There are zero targeted ad SDKs embedded in the app.</p>
+          <h2><span class="section-num">06</span> No Third-Party Ad Sharing</h2>
+          <p>We never sell, rent, or trade your personal data or flashcards to advertising networks, data brokers, or marketing platforms. There are no ads or ad trackers in the app.</p>
 
           <h2><span class="section-num">07</span> Children's Privacy</h2>
-          <p>Nikaro does not knowingly collect personally identifiable information from children under 13. If you believe a child has provided personal information, please contact us immediately.</p>
+          <p>Nikaro does not knowingly collect personal information from children under 13. If you believe a child has provided personal information, please contact us right away.</p>
 
           <h2><span class="section-num">08</span> Changes to This Policy</h2>
-          <p>We may update this Privacy Policy occasionally to reflect product improvements or legal requirements. Updated versions are published on this page with an updated effective date.</p>
+          <p>We may update this Privacy Policy from time to time to reflect app improvements or legal requirements. Updated versions are published on this page with an updated effective date.</p>
 
           <h2><span class="section-num">09</span> Contact Us</h2>
           <p>If you have questions or requests regarding this Privacy Policy or your data, reach us at: <a href="mailto:nikaro.app@gmail.com">nikaro.app@gmail.com</a>.</p>
@@ -494,28 +494,29 @@
         scheme_switch_dark: "Zum dunklen Design wechseln",
         scheme_switch_light: "Zum hellen Design wechseln",
         title: "Datenschutzerklärung",
-        meta: "Nikaro: Smart Flashcards • Stand: 25. Oktober 2026",
-        badge: "Privacy-First-Architektur",
+        meta: "Nikaro: Smarte Karteikarten • Stand: 25. Oktober 2026",
+        badge: "Datenschutz an erster Stelle",
         rights: "Alle Rechte vorbehalten.",
         footer_home: "← Zurück zur Startseite",
         body: `
           <p>Willkommen bei <strong>Nikaro</strong>. Wir respektieren deine Privatsphäre und schützen deine Daten. Unser Grundprinzip lautet: <strong>Deine Lerninhalte gehören allein dir</strong>.</p>
 
-          <h2><span class="section-num">01</span> Nutzerinhalte &amp; lokale Speicherung</h2>
-          <p>Nikaro ist nach dem Offline-First-Prinzip entwickelt:</p>
+          <h2><span class="section-num">01</span> Deine Lerninhalte &amp; Speicherung auf dem Gerät</h2>
+          <p>Nikaro funktioniert direkt auf deinem Gerät – auch ohne Internet:</p>
           <ul>
-            <li>Alle Stapel, Notizen, Lernverläufe, Wiederholungsintervalle und Tags werden lokal in einer privaten SQLite-Datenbank auf deinem Gerät gespeichert.</li>
+            <li>Alle Stapel, Karten, Lernverläufe, Wiederholungspläne und Tags werden lokal in einem privaten Speicher auf deinem Gerät abgelegt.</li>
             <li>Wir verkaufen, vermieten oder verwerten deine Karteikarten und Lerninhalte niemals.</li>
           </ul>
 
-          <h2><span class="section-num">02</span> Diagnose &amp; Absturzberichte</h2>
-          <p>Für eine zuverlässige FSRS-Planung und schnelle Fehlerbehebung nutzen wir branchenübliche Absturzberichte:</p>
+          <h2><span class="section-num">02</span> Stabilität &amp; Absturzberichte</h2>
+          <p>Damit die App zuverlässig läuft und wir Fehler schnell beheben können, nutzen wir standardmäßige Absturzberichte:</p>
           <ul>
-            <li><strong>Google Firebase Crashlytics:</strong> Bei einem unerwarteten Absturz werden nicht personenbezogene Fehlerprotokolle, Betriebssystemversion und Gerätemodell ausschließlich zur Stabilitätsverbesserung übermittelt.</li>
-            <li><strong>Google Play Services:</strong> Verwaltet Installation, Versionsprüfung und anonymisierte Leistungsdaten gemäß den Google-Play-Nutzungsbedingungen.</li>
+            <li><strong>Google Firebase Crashlytics:</strong> Bei einem unerwarteten Absturz werden anonyme technische Fehlerdetails, Betriebssystemversion und Gerätemodell ausschließlich zur Fehlerbehebung übermittelt.</li>
+            <li><strong>Google Play Services:</strong> Verwaltet Installation, Updates und anonymisierte Leistungsdaten gemäß den Google-Play-Nutzungsbedingungen.</li>
           </ul>
 
           <h2><span class="section-num">03</span> Geräteberechtigungen</h2>
+          <p>Nikaro fragt nur Berechtigungen an, die für Funktionen nötig sind, die du selbst nutzt:</p>
           <ul>
             <li><strong>Benachrichtigungen:</strong> Ausschließlich für von dir eingerichtete Lernerinnerungen.</li>
             <li><strong>Mikrofon / Audio (optional):</strong> Nur, wenn du eigene Aussprache-Aufnahmen für Karten erstellst. Aufnahmen bleiben lokal gespeichert.</li>
@@ -523,21 +524,21 @@
           </ul>
 
           <h2><span class="section-num">04</span> Optionale Cloud-Synchronisation</h2>
-          <p>Ein Benutzerkonto ist vollständig optional – Nikaro funktioniert 100% offline. Wenn du Cloud-Backup und geräteübergreifende Synchronisation aktivierst:</p>
+          <p>Ein Benutzerkonto ist vollständig optional – Nikaro funktioniert zu 100 % offline ohne Anmeldung. Wenn du Cloud-Backup und Synchronisation zwischen Geräten aktivierst:</p>
           <ul>
-            <li>Die Authentifizierung erfolgt sicher über <strong>Supabase</strong>. Zugangsdaten und Sitzungstoken werden per OS-Sicherheit (iOS Keychain / Android Keystore) verschlüsselt gespeichert.</li>
-            <li>Synchronisierte Stapel, Karten und Lernstände werden verschlüsselt per HTTPS/TLS übertragen.</li>
+            <li>Die Anmeldung erfolgt sicher über <strong>Supabase</strong>. Deine Anmeldesitzung wird über die integrierte Sicherheit deines Geräts (iOS Keychain und Android Keystore) geschützt.</li>
+            <li>Synchronisierte Stapel, Karten und Lernstände werden verschlüsselt übertragen (HTTPS).</li>
           </ul>
 
           <h2><span class="section-num">05</span> Konto- &amp; Datenlöschung</h2>
           <ul>
-            <li><strong>Sofortige Löschung in der App:</strong> Unter <em>Einstellungen &rarr; Profil &rarr; Konto löschen</em> werden Konto, Cloud-Stapel, Notizen und Lernprotokolle sofort und dauerhaft gelöscht.</li>
+            <li><strong>Sofortige Löschung in der App:</strong> Unter <em>Einstellungen &rarr; Profil &rarr; Konto löschen</em> werden Konto, Cloud-Stapel, Karten und Lernverläufe sofort und dauerhaft gelöscht.</li>
             <li><strong>Lokale Daten:</strong> Durch Deinstallation oder Löschen der App-Daten werden alle lokalen Lerninhalte sofort entfernt.</li>
             <li><strong>Löschung per E-Mail:</strong> Sende eine Anfrage mit dem Betreff <em>„Account Deletion Request“</em> an <a href="mailto:nikaro.app@gmail.com?subject=Account%20Deletion%20Request">nikaro.app@gmail.com</a> (Bearbeitung innerhalb von 30 Tagen).</li>
           </ul>
 
-          <h2><span class="section-num">06</span> Keine Weitergabe an Dritte</h2>
-          <p>Wir verkaufen oder teilen deine Daten nicht mit Werbenetzwerken oder Datenhändlern. Die App enthält keinerlei Werbe-SDKs.</p>
+          <h2><span class="section-num">06</span> Keine Weitergabe für Werbung</h2>
+          <p>Wir verkaufen oder teilen deine Daten niemals mit Werbenetzwerken oder Datenhändlern. Die App enthält keinerlei Werbung oder Werbe-Tracker.</p>
 
           <h2><span class="section-num">07</span> Datenschutz von Kindern</h2>
           <p>Nikaro erhebt wissentlich keine personenbezogenen Daten von Kindern unter 13 Jahren. Kontaktiere uns umgehend, falls dies dennoch geschehen sein sollte.</p>
@@ -557,38 +558,39 @@
         scheme_switch_light: "Включить светлую тему",
         title: "Политика конфиденциальности",
         meta: "Nikaro: Умные флеш-карточки • Действует с 25 октября 2026 г.",
-        badge: "Приватная архитектура",
+        badge: "Ваша приватность — в приоритете",
         rights: "Все права защищены.",
         footer_home: "← Вернуться на главную Nikaro",
         body: `
           <p>Добро пожаловать в <strong>Nikaro</strong>. Мы уважаем вашу приватность и придерживаемся простого принципа: <strong>все ваши учебные материалы принадлежат только вам</strong>.</p>
 
-          <h2><span class="section-num">01</span> Пользовательский контент и локальное хранение</h2>
-          <p>Nikaro построено по принципу offline-first:</p>
+          <h2><span class="section-num">01</span> Ваши карточки и хранение на устройстве</h2>
+          <p>Nikaro работает без интернета прямо на вашем телефоне или планшете:</p>
           <ul>
-            <li>Все колоды, заметки, история повторений, интервалы FSRS и теги хранятся локально в приватной базе SQLite прямо на вашем устройстве.</li>
-            <li>Мы не продаём, не передаём и не используем содержимое ваших карточек для монетизации или обучения моделей.</li>
+            <li>Все колоды, карточки, история обучения, расписание повторений и теги хранятся локально в защищённом хранилище на вашем устройстве.</li>
+            <li>Мы никогда не продаём, не передаём и не используем содержимое ваших карточек для рекламы или обучения сторонних систем.</li>
           </ul>
 
-          <h2><span class="section-num">02</span> Диагностика и отчёты о сбоях</h2>
-          <p>Для стабильной работы приложения и быстрого исправления ошибок используется стандартная диагностика сбоев:</p>
+          <h2><span class="section-num">02</span> Стабильность приложения и отчёты об ошибках</h2>
+          <p>Чтобы приложение работало стабильно, а ошибки исправлялись быстро, используется стандартная диагностика сбоев:</p>
           <ul>
-            <li><strong>Google Firebase Crashlytics:</strong> при неожиданном сбое передаются обезличенные трассировки стека, версия ОС и модель устройства — исключительно для отладки и повышения стабильности.</li>
-            <li><strong>Google Play Services:</strong> обеспечивает установку приложения, проверку версий и обезличенные системные метрики согласно условиям Google Play.</li>
+            <li><strong>Google Firebase Crashlytics:</strong> при неожиданном сбое передаются обезличенные технические сведения об ошибке, версия ОС и модель устройства — без личных данных, исключительно для исправления сбоев.</li>
+            <li><strong>Google Play Services:</strong> отвечает за установку приложения, обновления и обезличенные системные показатели согласно условиям Google Play.</li>
           </ul>
 
           <h2><span class="section-num">03</span> Разрешения устройства</h2>
+          <p>Nikaro запрашивает только те разрешения, которые нужны для выбранных вами функций:</p>
           <ul>
             <li><strong>Уведомления:</strong> используются только для напоминаний о повторении по вашему расписанию.</li>
-            <li><strong>Микрофон / Аудио (по желанию):</strong> запрашивается только при записи собственного произношения для карточек. Аудио хранится локально.</li>
-            <li><strong>Фото / Хранилище (по желанию):</strong> используется только при добавлении изображений в карточки.</li>
+            <li><strong>Микрофон / Аудио (по желанию):</strong> запрашивается только если вы записываете собственное произношение для карточек. Записи хранятся на вашем устройстве.</li>
+            <li><strong>Фото / Хранилище (по желанию):</strong> используется только если вы добавляете изображения в карточки.</li>
           </ul>
 
-          <h2><span class="section-num">04</span> Опциональная облачная синхронизация</h2>
-          <p>Аккаунт полностью необязателен — Nikaro работает 100% офлайн. Если вы решите включить резервное копирование и синхронизацию между устройствами:</p>
+          <h2><span class="section-num">04</span> Облачная синхронизация по желанию</h2>
+          <p>Регистрация полностью необязательна — Nikaro работает на 100% без интернета и без аккаунта. Если вы решите включить резервное копирование и синхронизацию между устройствами:</p>
           <ul>
-            <li>Авторизация защищена через <strong>Supabase</strong>. Токены сессии шифруются и хранятся средствами ОС (iOS Keychain и Android Keystore).</li>
-            <li>Синхронизируемые колоды, карточки и история повторений передаются по защищённому соединению HTTPS/TLS.</li>
+            <li>Вход в аккаунт защищён с помощью <strong>Supabase</strong>. Данные входа хранятся в зашифрованном виде с помощью встроенной защиты телефона (iOS Keychain и Android Keystore).</li>
+            <li>Синхронизируемые колоды, карточки и прогресс передаются по зашифрованному соединению (HTTPS).</li>
           </ul>
 
           <h2><span class="section-num">05</span> Удаление аккаунта и данных</h2>
@@ -598,11 +600,11 @@
             <li><strong>Запрос по почте:</strong> вы также можете написать на <a href="mailto:nikaro.app@gmail.com?subject=Account%20Deletion%20Request">nikaro.app@gmail.com</a> с темой <em>«Account Deletion Request»</em> (срок обработки — до 30 дней).</li>
           </ul>
 
-          <h2><span class="section-num">06</span> Передача третьим лицам</h2>
-          <p>Мы не продаём и не передаём ваши данные рекламным сетям или брокерам данных. В приложении полностью отсутствуют рекламные SDK.</p>
+          <h2><span class="section-num">06</span> Никакой передачи рекламным сетям</h2>
+          <p>Мы никогда не продаём и не передаём ваши данные рекламным сетям или брокерам данных. В приложении полностью отсутствуют реклама и рекламные трекеры.</p>
 
           <h2><span class="section-num">07</span> Конфиденциальность детей</h2>
-          <p>Nikaro сознательно не собирает персональные данные детей младше 13 лет. Если вам стало известно о таком случае, свяжитесь с нами.</p>
+          <p>Nikaro сознательно не собирает персональные данные детей младше 13 лет. Если вам стало известно о таком случае, пожалуйста, сразу свяжитесь с нами.</p>
 
           <h2><span class="section-num">08</span> Изменения политики</h2>
           <p>Обновлённая редакция политики публикуется на этой странице с указанием новой даты вступления в силу.</p>
@@ -619,52 +621,53 @@
         scheme_switch_light: "Увімкнути світлу тему",
         title: "Політика конфіденційності",
         meta: "Nikaro: Розумні флеш-картки • Чинна з 25 жовтня 2026 р.",
-        badge: "Приватна архітектура",
+        badge: "Ваша приватність — у пріоритеті",
         rights: "Усі права захищені.",
         footer_home: "← Повернутися на головну Nikaro",
         body: `
           <p>Вітаємо в <strong>Nikaro</strong>. Ми поважаємо вашу приватність і дотримуємося простого принципу: <strong>усі ваші навчальні матеріали належать виключно вам</strong>.</p>
 
-          <h2><span class="section-num">01</span> Контент користувача та локальне зберігання</h2>
-          <p>Nikaro створено за принципом offline-first:</p>
+          <h2><span class="section-num">01</span> Ваші картки та зберігання на пристрої</h2>
+          <p>Nikaro працює без інтернету прямо на вашому телефоні чи планшеті:</p>
           <ul>
-            <li>Усі колоди, нотатки, історія повторень, інтервали FSRS і теги зберігаються локально у приватній базі SQLite безпосередньо на вашому пристрої.</li>
-            <li>Ми не продаємо, не передаємо та не монетизуємо вміст ваших карток.</li>
+            <li>Усі колоди, картки, історія навчання, розклад повторень і теги зберігаються локально в приватному сховищі на вашому пристрої.</li>
+            <li>Ми ніколи не продаємо, не передаємо й не використовуємо вміст ваших карток для реклами чи сторонніх сервісів.</li>
           </ul>
 
-          <h2><span class="section-num">02</span> Діагностика та звіти про збої</h2>
-          <p>Для стабільної роботи та швидкого виправлення помилок використовується стандартна діагностика:</p>
+          <h2><span class="section-num">02</span> Стабільність додатка та звіти про помилки</h2>
+          <p>Щоб додаток працював надійно, а помилки виправлялися швидко, використовується стандартна діагностика збоїв:</p>
           <ul>
-            <li><strong>Google Firebase Crashlytics:</strong> у разі збою передаються знеособлені трасування стеку, версія ОС та модель пристрою — виключно для виправлення помилок.</li>
-            <li><strong>Google Play Services:</strong> забезпечує встановлення застосунку, перевірку версій та анонімні технічні метрики згідно з умовами Google Play.</li>
+            <li><strong>Google Firebase Crashlytics:</strong> у разі несподіваного збою передаються знеособлені технічні відомості про помилку, версія ОС та модель пристрою — без особистих даних, виключно для виправлення збоїв.</li>
+            <li><strong>Google Play Services:</strong> забезпечує встановлення додатка, оновлення та анонімні технічні показники згідно з умовами Google Play.</li>
           </ul>
 
           <h2><span class="section-num">03</span> Дозволи пристрою</h2>
+          <p>Nikaro запитує лише ті дозволи, які потрібні для обраних вами функцій:</p>
           <ul>
             <li><strong>Сповіщення:</strong> використовуються виключно для нагадувань про повторення за вашим графіком.</li>
-            <li><strong>Мікрофон / Аудіо (за бажанням):</strong> лише якщо ви записуєте власну вимову для карток. Аудіо зберігається локально.</li>
+            <li><strong>Мікрофон / Аудіо (за бажанням):</strong> лише якщо ви записуєте власну вимову для карток. Записи зберігаються на вашому пристрої.</li>
             <li><strong>Фото / Сховище (за бажанням):</strong> лише якщо ви додаєте зображення до карток.</li>
           </ul>
 
-          <h2><span class="section-num">04</span> Опційна хмарна синхронізація</h2>
-          <p>Обліковий запис не обов'язковий — Nikaro працює 100% офлайн. Якщо ви вирішите увімкнути синхронізацію між пристроями:</p>
+          <h2><span class="section-num">04</span> Хмарна синхронізація за бажанням</h2>
+          <p>Реєстрація повністю необов'язкова — Nikaro працює на 100% без інтернету й без акаунта. Якщо ви вирішите увімкнути синхронізацію між пристроями:</p>
           <ul>
-            <li>Автентифікація захищена через <strong>Supabase</strong>. Токени сесії шифруються й зберігаються засобами ОС (iOS Keychain та Android Keystore).</li>
-            <li>Синхронізовані колоди, картки та історія передаються шифрованим з'єднанням HTTPS/TLS.</li>
+            <li>Вхід в акаунт захищено за допомогою <strong>Supabase</strong>. Дані входу зберігаються в зашифрованому вигляді засобами вбудованого захисту телефону (iOS Keychain та Android Keystore).</li>
+            <li>Синхронізовані колоди, картки та прогрес передаються захищеним шифрованим з'єднанням (HTTPS).</li>
           </ul>
 
           <h2><span class="section-num">05</span> Видалення акаунта та даних</h2>
           <ul>
-            <li><strong>Миттєве видалення в застосунку:</strong> відкрийте <em>Налаштування &rarr; Профіль &rarr; Видалити акаунт</em>. Усі хмарні дані буде видалено негайно й назавжди.</li>
-            <li><strong>Локальні дані:</strong> видалення застосунку або очищення його даних одразу видаляє всі локальні колоди на пристрої.</li>
+            <li><strong>Миттєве видалення в додатку:</strong> відкрийте <em>Налаштування &rarr; Профіль &rarr; Видалити акаунт</em>. Усі хмарні дані буде видалено негайно й назавжди.</li>
+            <li><strong>Локальні дані:</strong> видалення додатка або очищення його даних одразу видаляє всі локальні колоди на пристрої.</li>
             <li><strong>Запит на пошту:</strong> ви також можете написати на <a href="mailto:nikaro.app@gmail.com?subject=Account%20Deletion%20Request">nikaro.app@gmail.com</a> з темою <em>«Account Deletion Request»</em> (обробка до 30 днів).</li>
           </ul>
 
-          <h2><span class="section-num">06</span> Передача третім сторонам</h2>
-          <p>Ми не продаємо та не передаємо ваші дані рекламним мережам чи брокерам даних. У застосунку немає рекламних SDK.</p>
+          <h2><span class="section-num">06</span> Жодної передачі рекламним мережам</h2>
+          <p>Ми ніколи не продаємо й не передаємо ваші дані рекламним мережам чи брокерам даних. У додатку повністю відсутні реклама та рекламні трекери.</p>
 
           <h2><span class="section-num">07</span> Конфіденційність дітей</h2>
-          <p>Nikaro свідомо не збирає персональні дані дітей віком до 13 років. Якщо вам відомо про такий випадок, зверніться до нас.</p>
+          <p>Nikaro свідомо не збирає персональні дані дітей віком до 13 років. Якщо вам відомо про такий випадок, будь ласка, одразу зв'яжіться з нами.</p>
 
           <h2><span class="section-num">08</span> Зміни до політики</h2>
           <p>Оновлення цієї політики публікуються на цій сторінці з новою датою набуття чинності.</p>

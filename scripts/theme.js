@@ -111,9 +111,12 @@
       }
     });
 
-    // Sync header theme button indicator
+    // Sync header theme button indicator (prefer localized label if present)
     const themeLabel = document.getElementById('currentThemeLabel');
-    if (themeLabel) themeLabel.textContent = THEMES[themeKey].name;
+    if (themeLabel) {
+      const labelEl = document.querySelector('[data-theme-key="' + themeKey + '"] [data-theme-name]');
+      themeLabel.textContent = (labelEl && labelEl.textContent) ? labelEl.textContent : THEMES[themeKey].name;
+    }
 
     const themeDot = document.getElementById('currentThemeDot');
     if (themeDot) themeDot.className = 'theme-btn-dot dot-' + themeKey;
@@ -194,6 +197,9 @@
     getResolvedScheme,
     getStoredScheme,
     getStoredTheme,
+    syncThemeLabel() {
+      syncThemeUI(getStoredTheme());
+    },
     init() {
       syncThemeUI(getStoredTheme());
       syncSchemeUI();
