@@ -694,6 +694,19 @@
       if (btn) btn.setAttribute('aria-expanded', 'false');
     }
 
+    const LANG_DISPLAY_CODE_OVERRIDES = {
+      uk: 'UA',
+      be: 'BY',
+      cs: 'CZ',
+      kk: 'KZ',
+      el: 'GR',
+    };
+
+    function formatLanguageDisplayCode(lang) {
+      const normalized = String(lang || '').trim().split(/[-_]/)[0].toLowerCase();
+      return LANG_DISPLAY_CODE_OVERRIDES[normalized] || normalized.toUpperCase();
+    }
+
     function setLanguage(lang) {
       if (!policyLocales[lang]) lang = 'en';
       document.documentElement.lang = lang;
@@ -710,7 +723,7 @@
       if (bodyEl) bodyEl.innerHTML = t.body;
 
       const labelEl = document.getElementById('currentLangLabel');
-      if (labelEl) labelEl.textContent = lang.toUpperCase();
+      if (labelEl) labelEl.textContent = formatLanguageDisplayCode(lang);
 
       document.querySelectorAll('[data-lang-code]').forEach((opt) => {
         const active = opt.getAttribute('data-lang-code') === lang;
